@@ -47,7 +47,7 @@ export const projects = [
     description:
       "App para registrar gastos e ver para onde o dinheiro vai, com gráficos por categoria e metas mensais. Funciona offline e guarda tudo no navegador.",
     tags: ["React", "Chart.js", "LocalStorage"],
-    demoUrl: "bomcorte.vercel.app",
+    demoUrl: "https://bomcorte.vercel.app",
     repoUrl: "#",
   },
   {
@@ -55,7 +55,7 @@ export const projects = [
     description:
       "E-commerce de demonstração com busca, filtros e carrinho. Foco em desempenho, com imagens otimizadas e carregamento rápido.",
     tags: ["JavaScript", "CSS Grid", "API REST"],
-    demoUrl: "mc-lanches.vercel.app",
+    demoUrl: "htps://mc-lanches.vercel.app",
     repoUrl: "#",
   },
   {
