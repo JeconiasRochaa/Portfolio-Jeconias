@@ -20,9 +20,9 @@ export const profile = {
 
 // ---------- CONTATOS ----------
 export const contact = {
-  email: "seuemail@exemplo.com",
+  email: "jeconiasrochaa@gmail.com",
   // WhatsApp: só números, com país e DDD. Ex.: 5582999999999
-  whatsapp: "5582999999999",
+  whatsapp: "5582981845421",
   whatsappMessage: "Olá, Jeconias! Vi seu portfólio e gostaria de conversar.",
   phone: "", // opcional. Ex.: "(82) 99999-9999"
 };
@@ -31,7 +31,7 @@ export const contact = {
 // Adicione, remova ou reordene à vontade.
 export const socials = [
   { label: "GitHub", url: "https://github.com/seu-usuario" },
-  { label: "LinkedIn", url: "https://www.linkedin.com/in/seu-usuario" },
+  { label: "LinkedIn", url: "https://www.linkedin.com/in/jeconias-rocha-b56495302/" },
   { label: "Instagram", url: "" },
   { label: "Currículo (PDF)", url: "" }, // ex.: "/curriculo.pdf" (coloque o arquivo na pasta public)
 ];
@@ -47,15 +47,15 @@ export const projects = [
     description:
       "App para registrar gastos e ver para onde o dinheiro vai, com gráficos por categoria e metas mensais. Funciona offline e guarda tudo no navegador.",
     tags: ["React", "Chart.js", "LocalStorage"],
-    demoUrl: "#",
+    demoUrl: "bomcorte.vercel.app",
     repoUrl: "#",
   },
   {
-    title: "Loja de plantas com carrinho",
+    title: "Lanchonete com emissão de nota de pedido",
     description:
       "E-commerce de demonstração com busca, filtros e carrinho. Foco em desempenho, com imagens otimizadas e carregamento rápido.",
     tags: ["JavaScript", "CSS Grid", "API REST"],
-    demoUrl: "#",
+    demoUrl: "mc-lanches.vercel.app",
     repoUrl: "#",
   },
   {
