@@ -236,7 +236,7 @@ function Contact() {
     <section id="contato" className="contact">
       <div className="wrap">
         <h2>Tem um projeto ou uma vaga? Me chama.</h2>
-        <p className="sub center">Respondo em até 24 horas.</p>
+        <p className="sub center">Respondo Rapido.</p>
         {contact.email && <a className="mail" href={`mailto:${contact.email}`}>{contact.email}</a>}
         {contact.phone && <p className="phone">{contact.phone}</p>}
         <div className="soc">
