@@ -55,7 +55,7 @@ export const projects = [
     description:
       "E-commerce de demonstração com busca, filtros e carrinho. Foco em desempenho, com imagens otimizadas e carregamento rápido.",
     tags: ["JavaScript", "CSS Grid", "API REST"],
-    demoUrl: "htps://mc-lanches.vercel.app",
+    demoUrl: "https://mc-lanches.vercel.app",
     repoUrl: "#",
   },
   {
